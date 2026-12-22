@@ -3,6 +3,11 @@
   "notGrouped": "bottom",
   "groupings": [
     {
+      "title": "Rust development",
+      "description": "Build web applications with Topcoat and work with databases using Toasty.",
+      "skills": ["topcoat", "toasty"]
+    },
+    {
       "title": "GitHub workflows",
       "description": "Skills for issue-driven development and auditable pull-request workflows.",
       "skills": ["github-issues-task-manager"]

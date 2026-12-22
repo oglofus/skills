@@ -1,0 +1,4 @@
+interface:
+  display_name: "Topcoat"
+  short_description: "Build and debug Rust applications with Topcoat"
+  default_prompt: "Use $topcoat to add a server-rendered page with a typed route and a reactive search field, then verify it in this app."

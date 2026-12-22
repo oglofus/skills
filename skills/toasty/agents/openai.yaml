@@ -1,0 +1,4 @@
+interface:
+  display_name: "Toasty"
+  short_description: "Model, query and migrate Rust databases with Toasty"
+  default_prompt: "Use $toasty to add a related model, generate and review its migration, and test the query against a temporary database."

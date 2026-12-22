@@ -2,7 +2,39 @@
 
 Public agent skills from [Oglofus](https://github.com/oglofus), packaged for the open [skills.sh](https://skills.sh/) ecosystem.
 
-## Available skills
+## Rust development
+
+Install both skills for Codex in the current project with the [skills CLI](https://skills.sh/docs/cli).
+
+```bash
+npx skills add oglofus/skills --skill topcoat toasty --agent codex
+```
+
+Add `--global` to make them available across projects. To select a different agent interactively, omit `--agent codex`. Each skill also works independently.
+
+### [Topcoat](skills/topcoat/SKILL.md)
+
+Build and debug Rust web applications, from typed routes and server-rendered views to interactive shards and procedures. The skill distinguishes published crates from upstream changes with the same version number.
+
+```bash
+npx skills add oglofus/skills@topcoat
+```
+
+Try “Use $topcoat to update the search results as I type. Keep focus in the search box and verify that the page stays loaded.”
+
+### [Toasty](skills/toasty/SKILL.md)
+
+Model relationships, write scoped queries, and review database migrations. The skill checks the driver and distinguishes standalone migration commands from older embedded CLIs.
+
+```bash
+npx skills add oglofus/skills@toasty
+```
+
+Try “Use $toasty to load authors and their books without one query per author. Test the result with an empty collection and two authors who share a name.”
+
+Both skills include focused Markdown references. Their optional Python 3.9+ helpers can read documentation from a local source checkout or use locked Cargo metadata to identify the installed release. Toasty only downloads documentation when given `--fetch`. See the [Topcoat helper instructions](skills/topcoat/SKILL.md#check-a-guide-against-the-application) and [Toasty helper instructions](skills/toasty/SKILL.md#find-the-matching-source).
+
+## GitHub workflows
 
 ### GitHub Issues task manager
 
@@ -66,11 +98,21 @@ After installation, review the generated files, commit them on a branch, and ope
 
 ```text
 skills/
-└── github-issues-task-manager/
+├── github-issues-task-manager/
+│   ├── SKILL.md
+│   ├── AGENTS.md
+│   ├── rule.mdc
+│   └── templates/
+├── topcoat/
+│   ├── SKILL.md
+│   ├── agents/
+│   ├── references/
+│   └── scripts/
+└── toasty/
     ├── SKILL.md
-    ├── AGENTS.md
-    ├── rule.mdc
-    └── templates/
+    ├── agents/
+    ├── references/
+    └── scripts/
 scripts/
 └── install.sh
 ```
